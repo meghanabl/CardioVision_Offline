@@ -1,0 +1,19 @@
+# Core app
+streamlit>=1.40
+numpy
+pandas
+scipy
+matplotlib
+# Signal processing (preprocessing/pipeline.py)
+PyWavelets
+kneed
+neurokit2
+# Models
+# The shipped rf_model.pkl / label encoders were pickled with scikit-learn 1.8.0; use the same version.
+scikit-learn==1.8.0
+joblib
+torch
+# Explainability
+shap
+# Optional: only needed if you add xgb_*.pkl model files to models/
+# xgboost
